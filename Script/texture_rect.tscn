@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://ru5n653ujlyd"]
+
+[ext_resource type="Texture2D" uid="uid://pqgmv42wsosj" path="res://coracao.png" id="1_qtnyh"]
+
+[node name="TextureRect" type="TextureRect"]
+offset_left = 3707.0
+offset_top = 476.0
+offset_right = 8707.0
+offset_bottom = 4863.0
+scale = Vector2(0.415, 0.415)
+size_flags_horizontal = 2
+size_flags_vertical = 0
+texture = ExtResource("1_qtnyh")

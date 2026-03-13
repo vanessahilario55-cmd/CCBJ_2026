@@ -1,0 +1,38 @@
+[gd_scene load_steps=2 format=3 uid="uid://dppnxvnidoivq"]
+
+[ext_resource type="Script" uid="uid://by5snaoefce7r" path="res://Script/h_slider_music.gd" id="1_vppid"]
+
+[node name="Control_volume" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+
+[node name="HSliderMusic" type="HSlider" parent="."]
+layout_mode = 0
+offset_right = 252.0
+offset_bottom = 104.0
+script = ExtResource("1_vppid")
+
+[node name="Label" type="Label" parent="HSliderMusic"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="HSliderSFX" type="HSlider" parent="."]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 118.0
+offset_right = 252.0
+offset_bottom = 134.0
+
+[node name="Label" type="Label" parent="HSliderSFX"]
+layout_mode = 0
+offset_left = 102.0
+offset_top = -24.0
+offset_right = 142.0
+offset_bottom = -1.0

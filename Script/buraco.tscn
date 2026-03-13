@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3 uid="uid://borgo6bwwuu18"]
+
+[ext_resource type="Script" uid="uid://cjed8ui3dnvg" path="res://buraco.gd" id="1_suwrb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jo4bv"]
+size = Vector3(500, 0.07, 500)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7avd0"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bb2xd"]
+material = SubResource("StandardMaterial3D_7avd0")
+size = Vector3(500, 0.07, 500)
+
+[node name="buraco" type="Node3D"]
+
+[node name="Area3D" type="Area3D" parent="."]
+script = ExtResource("1_suwrb")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+shape = SubResource("BoxShape3D_jo4bv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_bb2xd")
+
+[connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]

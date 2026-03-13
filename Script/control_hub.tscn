@@ -1,0 +1,47 @@
+[gd_scene load_steps=3 format=3 uid="uid://cqfwu7gaysnpe"]
+
+[ext_resource type="Script" uid="uid://dk5tik7vwl8nx" path="res://control_hub.gd" id="1_38466"]
+[ext_resource type="PackedScene" uid="uid://ru5n653ujlyd" path="res://Script/texture_rect.tscn" id="2_p5jwf"]
+
+[node name="ControlHub" type="Control" node_paths=PackedStringArray("hpNodesArray") groups=["hud"]]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 10.0
+offset_right = 4.0
+offset_bottom = 10.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.0024974926, 0.0024974926)
+script = ExtResource("1_38466")
+hpNodesArray = [NodePath("HBoxContainer/TextureRect"), NodePath("HBoxContainer/TextureRect2"), NodePath("HBoxContainer/TextureRect3")]
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 20056.0
+offset_bottom = 6030.0
+
+[node name="TextureRect" parent="HBoxContainer" instance=ExtResource("2_p5jwf")]
+layout_mode = 2
+
+[node name="TextureRect2" parent="HBoxContainer" instance=ExtResource("2_p5jwf")]
+layout_mode = 2
+
+[node name="TextureRect3" parent="HBoxContainer" instance=ExtResource("2_p5jwf")]
+layout_mode = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_right = 197.723
+anchor_bottom = 37.937
+offset_left = 49794.195
+offset_top = -2802.8113
+offset_right = 49795.105
+offset_bottom = -2802.6992
+grow_horizontal = 0
+theme_override_font_sizes/normal_font_size = 3326
+bbcode_enabled = true
